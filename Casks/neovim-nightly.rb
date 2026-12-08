@@ -2,8 +2,8 @@ cask "neovim-nightly" do
   arch arm: "arm64", intel: "x86_64"
 
   version :latest
-  sha256 arm:   "b443ce85b77b1f8261624cd436b69cf694557056989d7c7a489cdd04e31d98ec",
-         intel: "f5bf65026cffda7bcc7e0456fe1ce064162c7623e374113fe0e6bb4bff626ebe"
+  sha256 arm:   "49589ddd150b58978bfade443479574dc0eacc9419cf0f64d666df93ee509f0f",
+         intel: "6064a2ccece90d0160685c2de1b4c62e60f84af8d350b7204f28983bc8794051"
 
   url "https://github.com/neovim/neovim/releases/download/nightly/nvim-macos-#{arch}.tar.gz"
   name "Neovim"
